@@ -62,3 +62,4 @@ Set your download destination and your default segment count before the first qu
 Turbo Download Manager Chrome is a third-party browser extension. Chrome, Edge, and Windows are trademarks of their respective owners. Capabilities and limits of the extension can differ between releases and browser versions.
 
 <!-- m:acb105edcd -->
+
